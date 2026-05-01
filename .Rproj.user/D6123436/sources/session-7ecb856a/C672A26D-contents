@@ -1,0 +1,35 @@
+---
+title: "About Me"
+---
+
+<div class="row">
+  <div class="col-md-12">
+
+<br>
+
+### 🎓 Academic Background
+My academic journey is somewhat unconventional—it started on the Tibetan Plateau and led me to the field of health data science.
+
+I hold a **Master of Agriculture in Agronomy & Seed Industry** and a **Bachelor of Agriculture in Forage & Grassland Science** from China Agricultural University. During those six years, I conducted extensive field experiments to study how complex ecosystems respond to climate change and human activities. This hands-on experience in ecological research gave me a solid foundation in experimental design, but it also made me acutely aware of the analytical limitations when dealing with strong spatial heterogeneity and incomplete data. 
+
+Motivated by the challenge of extracting reliable, data-driven stories from noisy data, I transitioned into the **MSPH program in Biostatistics** (with a Data Science certificate) at the **Rollins School of Public Health, Emory University**. Here, I have built a robust quantitative toolkit, mastering probability, causal inference, survival analysis, and reproducible programming in R, SAS, and Python.
+
+<hr>
+
+### 🔬 Research Interests & Experience
+My core research interest lies in **developing and applying rigorous statistical methods for complex, incomplete, and heterogeneous data** arising from real-world biomedical cohorts.
+
+* **Survival Analysis & Causal Inference:** For my master's thesis under Dr. Kirk Easley, I am analyzing data from the NA-ACCORD cohort to compare the risks of opportunistic infections among people with HIV. To address clinical complexities like left truncation, limited covariate overlap, and competing risks, I implemented a robust pipeline combining multiple imputation (MICE) with propensity score weighting and Fine-Gray modeling.
+* **Epidemiological Modeling:** Under Dr. Alex Edwards, I analyzed the HAALSI cohort to investigate the stage-dependent association between cognitive function and SARS-CoV-2 serology. Using a two-part hurdle model framework, I uncovered behavioral versus immunological pathways, presenting this work at Georgia Statistics Day 2025.
+
+My ultimate goal is to grow into a biostatistician who develops robust methods to jointly address missingness and effect heterogeneity, making statistical inferences more credible in clinical settings.
+
+<hr>
+
+### 🎨 Beyond the Data
+When I'm not writing R code or debugging propensity score weights, I am a passionate creator and a self-proclaimed milk tea enthusiast! 
+
+I love spending my free time doing hands-on crafts, painting, and crocheting. Whether it's weaving a new pattern or sketching out a creative idea, I find that the patience and attention to detail required in art perfectly balance the rigorous logic of data science. And of course, every good coding session or crafting afternoon is fueled by a great cup of boba milk tea. 🧋
+
+  </div>
+</div>

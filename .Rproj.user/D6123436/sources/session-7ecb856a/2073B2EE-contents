@@ -1,0 +1,26 @@
+name: "Lihui's Portfolio"
+output_dir: "docs"
+navbar:
+  title: "Lihui Duan"
+  left:
+    - text: "Home"
+      href: index.html
+      icon: fa-home
+    - text: "About"
+      href: about.html
+      icon: fa-user
+    - text: "Projects"
+      href: projects.html
+      icon: fa-chart-bar
+    - text: "CV"
+      href: files/CV_Lihui_Duan.pdf 
+      icon: fa-file-pdf
+  right:
+    - href: https://github.com/LihuiDuan915
+      icon: fa-github
+    - href: https://www.linkedin.com/in/lihui-duan-78a74a318/
+      icon: fa-linkedin
+output:
+  html_document:
+    theme: flatly
+    css: style.css

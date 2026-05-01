@@ -1,0 +1,22 @@
+---
+title: "Graduate-Level Projects"
+---
+
+<p>Below are highlights of my recent academic and data science projects. These projects demonstrate my capabilities in statistical modeling, interactive data visualization, and reproducible research workflows.</p>
+
+<div class="project-card">
+  <h3>Interactive Survival Analysis Dashboard</h3>
+  <p><strong>Description:</strong> A flexdashboard built in R to visualize the era-dependent association between CNS toxoplasmosis and subsequent depression in people living with HIV. The dashboard features interactive Kaplan-Meier curves and competing-risks cumulative incidence functions to help clinicians intuitively understand survival patterns.</p>
+  <p>
+    <a href="https://LihuiDuan915.github.io/toxo-survival-dashboard/" class="btn btn-primary btn-sm" target="_blank">View Dashboard</a> 
+    <a href="https://github.com/LihuiDuan915/toxo-survival-dashboard" class="btn btn-default btn-sm" target="_blank">GitHub Repo</a>
+  </p>
+</div>
+
+<div class="project-card">
+  <h3>RSV Vaccination Coverage Analysis & Reproducible Pipeline</h3>
+  <p><strong>Description:</strong> An end-to-end reproducible data science project analyzing Respiratory Syncytial Virus (RSV) vaccination disparities across different racial and ethnic groups using CDC data. Beyond the statistical summaries and `ggplot2` visualizations, the project heavily emphasizes reproducibility: it utilizes `renv` for strict package version control, `Makefile` for automated build processes, and `Docker` containerization to ensure the analytical environment can be exactly replicated on any machine.</p>
+  <p>
+    <a href="https://github.com/LihuiDuan915/data550-Final-project" class="btn btn-default btn-sm" target="_blank">GitHub Repo</a>
+  </p>
+</div>

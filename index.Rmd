@@ -1,0 +1,17 @@
+---
+title: "Welcome to My Portfolio"
+---
+
+<div class="row">
+<div class="col-sm-4" style="text-align: center;">
+<br>
+<img src="images/profile.jpg" class="profile-img" style="width:80%; max-width:250px;">
+</div>
+<div class="col-sm-8">
+<br>
+<h2>Hello, I'm Lihui Duan</h2>
+<p>I am a biostatistics and public health professional specializing in survival analysis, causal inference, and health data science.</p>
+<p>Currently, I am studying at the Rollins School of Public Health, Emory University. My research focuses on evaluating long-term clinical outcomes in populations with HIV using advanced statistical modeling.</p>
+<p>Welcome to my personal website. Feel free to explore my <a href="projects.html">recent projects</a> or view my <a href="files/CV_Lihui_Duan.pdf" target="_blank">CV</a>.</p>
+</div>
+</div>
